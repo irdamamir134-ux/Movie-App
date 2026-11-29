@@ -5,6 +5,9 @@ export default function OverviewSection() {
   return (
     <View style={styles.overview}>
       <Image style={styles.overviewImage} source={require("@/assets/images/overview.jpg")}/>
+    <View style={styles.cover}>
+
+    </View>
     </View>
   );
 }
@@ -18,5 +21,13 @@ const styles = StyleSheet.create({
     height: "100%",
     width: "100%",
     objectFit: "cover",
+  },
+  cover: {
+    position: "absolute",
+    top: 0,
+    bottom: 0,
+    left: 0,
+    right: 0,
+    backgroundColor: "rgba(0,0,0,0.8)"
   },
 });
