@@ -1,18 +1,22 @@
 import React from 'react';
-import { View, Text, StyleSheet } from 'react-native';
+import { Image, View, Text, StyleSheet } from 'react-native';
 
 export default function OverviewSection() {
   return (
     <View style={styles.overview}>
-      <Text></Text>
+      <Image style={styles.overviewImage} source={require("@/assets/images/overview.jpg")}/>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
   overview: {
-    flex: 1,
-    justifyContent: 'center',
-    alignItems: 'center',
+    height: 400,
+    position: "relative",
+  },
+  overviewImage: {
+    height: "100%",
+    width: "100%",
+    objectFit: "cover",
   },
 });
