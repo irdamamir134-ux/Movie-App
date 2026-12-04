@@ -8,7 +8,7 @@ import { LinearGradient } from "expo-linear-gradient"
 export default function OverviewSection() {
   return (
     <View style={styles.overview}>
-      <Image style={styles.overviewImage} source={require("@/assets/images/overview.jpg")}/>
+      <Image style={styles.overviewImage} source={require("@/assets/images/overview.png")}/>
     <View style={styles.cover}>
       <SafeAreaView style={{flex: 1}}>
         <View style={styles.header}>
@@ -24,7 +24,12 @@ export default function OverviewSection() {
           </TouchableOpacity>
         </View>
       </SafeAreaView>
-      <LinearGradient style={styles.blur} colors={["transparent", Colors.background]}></LinearGradient>
+      <LinearGradient style={styles.blur} colors={["transparent", Colors.background]}>
+        <View>
+          <Text numberOfLines={1}
+          style={{fontSize: 26, fontWeight: "600", color: Colors.text}}>Above the Below </Text>
+        </View>
+      </LinearGradient>
     </View>
     </View>
   );
