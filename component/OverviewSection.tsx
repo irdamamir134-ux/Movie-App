@@ -3,6 +3,7 @@ import { Image, View, Text, StyleSheet, TouchableOpacity } from 'react-native';
 import { SafeAreaView } from "react-native-safe-area-context";
 import Colors from "../constants/colors";
 import { Feather } from "@expo/vector-icons";
+import { LinearGradient } from "expo-linear-gradient"
 
 export default function OverviewSection() {
   return (
@@ -23,6 +24,7 @@ export default function OverviewSection() {
           </TouchableOpacity>
         </View>
       </SafeAreaView>
+      <LinearGradient style={styles.blur} colors={["transparent", Colors.background]}></LinearGradient>
     </View>
     </View>
   );
@@ -60,4 +62,10 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center"
   },
+  blur: {
+    height: 150,
+    width: "100%",
+    padding: 14,
+    justifyContent: "space-around",
+  }
 });
