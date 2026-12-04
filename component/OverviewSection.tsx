@@ -32,9 +32,10 @@ export default function OverviewSection() {
           style={{fontSize: 26, fontWeight: "600", color: Colors.text}}>
             Above the Below </Text>
           <TouchableOpacity activeOpacity={0.8} style={styles.playbutton}>
-            <FontAwesome name="play-circle" size={24} color= {Colors.text} />
+            <FontAwesome name="play" size={24} color= {Colors.text} style={{marginLeft: 3}} />
           </TouchableOpacity>
         </View>
+        <Text style={{color: Colors.gray}}>2026 ‧ Thriller/Action ‧</Text>
       </LinearGradient>
     </View>
     </View>
@@ -77,7 +78,7 @@ const styles = StyleSheet.create({
     height: 150,
     width: "100%",
     padding: 14,
-    justifyContent: "space-around",
+    justifyContent: "flex-end",
   },
   playbutton: {
     height: 60,
