@@ -4,6 +4,7 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import Colors from "../constants/colors";
 import { Feather } from "@expo/vector-icons";
 import { LinearGradient } from "expo-linear-gradient"
+import { FontAwesome } from "@expo/vector-icons";
 
 export default function OverviewSection() {
   return (
@@ -25,9 +26,14 @@ export default function OverviewSection() {
         </View>
       </SafeAreaView>
       <LinearGradient style={styles.blur} colors={["transparent", Colors.background]}>
-        <View>
+        <View 
+        style={{flexDirection: "row", alignItems:"center", justifyContent:"space-between"}}>
           <Text numberOfLines={1}
-          style={{fontSize: 26, fontWeight: "600", color: Colors.text}}>Above the Below </Text>
+          style={{fontSize: 26, fontWeight: "600", color: Colors.text}}>
+            Above the Below </Text>
+          <TouchableOpacity activeOpacity={0.8} style={styles.playbutton}>
+            <FontAwesome name="play-circle" size={24} color= {Colors.text} />
+          </TouchableOpacity>
         </View>
       </LinearGradient>
     </View>
@@ -72,5 +78,13 @@ const styles = StyleSheet.create({
     width: "100%",
     padding: 14,
     justifyContent: "space-around",
-  }
+  },
+  playbutton: {
+    height: 60,
+    width: 60,
+    borderRadius: "50%",
+    alignItems: "center",
+    justifyContent: "center",
+    backgroundColor: Colors.surface
+  },
 });
