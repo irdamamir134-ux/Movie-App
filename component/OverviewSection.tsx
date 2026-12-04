@@ -1,12 +1,28 @@
 import React from 'react';
-import { Image, View, Text, StyleSheet } from 'react-native';
+import { Image, View, Text, StyleSheet, TouchableOpacity } from 'react-native';
+import { SafeAreaView } from "react-native-safe-area-context";
+import Colors from "../constants/colors";
+import { Feather } from "@expo/vector-icons";
 
 export default function OverviewSection() {
   return (
     <View style={styles.overview}>
       <Image style={styles.overviewImage} source={require("@/assets/images/overview.jpg")}/>
     <View style={styles.cover}>
-
+      <SafeAreaView style={{flex: 1}}>
+        <View style={styles.header}>
+          <View style={{flexDirection: "row", alignItems: "center"}}>
+            <View style={{marginLeft: 8}}>
+              <Text style={{color: Colors.text, fontSize: 22, fontWeight: "600"}}>Welcome Irdam!</Text>
+            </View>
+          </View>
+          <TouchableOpacity 
+          style={styles.searchWrapper}
+          activeOpacity={0.8}>
+            <Feather name="search" size={24} color={Colors.text} />
+          </TouchableOpacity>
+        </View>
+      </SafeAreaView>
     </View>
     </View>
   );
@@ -29,5 +45,19 @@ const styles = StyleSheet.create({
     left: 0,
     right: 0,
     backgroundColor: "rgba(0,0,0,0.8)"
+  },
+  header: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    padding: 14,
+  },
+  searchWrapper: {
+    height: 50,
+    width: 50,
+    backgroundColor: "#535456",
+    borderRadius: 50,
+    alignItems: "center",
+    justifyContent: "center"
   },
 });
