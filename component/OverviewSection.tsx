@@ -30,7 +30,7 @@ export default function OverviewSection() {
         style={{flexDirection: "row", alignItems:"center", justifyContent:"space-between"}}>
           <Text numberOfLines={1}
           style={{fontSize: 26, fontWeight: "600", color: Colors.text}}>
-            Above the Below </Text>
+            Above The Below </Text>
           <TouchableOpacity activeOpacity={0.8} style={styles.playbutton}>
             <FontAwesome name="play" size={24} color= {Colors.text} style={{marginLeft: 3}} />
           </TouchableOpacity>
