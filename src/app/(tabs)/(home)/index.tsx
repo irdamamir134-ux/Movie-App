@@ -22,6 +22,7 @@ export default function HomeScreen() {
           <View style={{marginVertical: 20}}>
             <SectionHeader title="Trending now 🔥"/>
           </View>
+          <MovieCard/>
         </View>
       </ScrollView>
     </View>
