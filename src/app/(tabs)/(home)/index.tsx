@@ -2,6 +2,7 @@ import React from 'react';
 import { View, Text, StyleSheet, ScrollView, TouchableOpacity } from 'react-native';
 import Colors from "../../../../constants/colors";
 import OverviewSection from '../../../../component/OverviewSection';
+import MovieCard from '../../../../component/MovieCard';
 
 const SectionHeader = ({title}: {title: string})=> {
   return (
