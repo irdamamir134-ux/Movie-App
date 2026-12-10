@@ -32,7 +32,6 @@ export default function HomeScreen() {
         <View style={{ flex: 1 }}>
           <View style={{ marginVertical: 20 }}>
             <SectionHeader title="Trending now 🔥" />
-          </View>
           <FlatList data={movies} renderItem={({ item }) => (
             <MovieCard 
               genre = {item.genre} 
@@ -41,9 +40,40 @@ export default function HomeScreen() {
               />
             )}
             horizontal />
+            </View>
         </View>
           <View style={{ marginVertical: 20 }}>
             <SectionHeader title="New Releases" />
+            <FlatList data={movies} renderItem={({ item }) => (
+            <MovieCard 
+              genre = {item.genre} 
+              title={item.title} 
+              image={item.image}
+              />
+            )}
+            horizontal />
+          </View>
+          <View style={{ marginVertical: 20 }}>
+            <SectionHeader title="Popular Movies" />
+            <FlatList data={movies} renderItem={({ item }) => (
+            <MovieCard 
+              genre = {item.genre} 
+              title={item.title} 
+              image={item.image}
+              />
+            )}
+            horizontal />
+          </View>
+          <View style={{ marginVertical: 20 }}>
+            <SectionHeader title="Upcoming movies" />
+            <FlatList data={movies} renderItem={({ item }) => (
+            <MovieCard 
+              genre = {item.genre} 
+              title={item.title} 
+              image={item.image}
+              />
+            )}
+            horizontal />
           </View>
       </ScrollView>
     </View>

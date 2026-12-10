@@ -28,7 +28,7 @@ const styles = StyleSheet.create({
   container: {
     width: hs(110),
     marginHorizontal: 8,
-    marginVertical: 14,
+    marginVertical: 5,
   },
   image: {
     height: vs(150),
