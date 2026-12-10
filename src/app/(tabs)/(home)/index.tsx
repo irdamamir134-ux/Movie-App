@@ -42,6 +42,9 @@ export default function HomeScreen() {
             )}
             horizontal />
         </View>
+          <View style={{ marginVertical: 20 }}>
+            <SectionHeader title="New Releases" />
+          </View>
       </ScrollView>
     </View>
   );

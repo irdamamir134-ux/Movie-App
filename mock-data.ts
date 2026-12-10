@@ -6,7 +6,7 @@ export const movies = [
   },
   {
     title: "Mulan",
-    genre: "Action/Adventure",
+    genre: "Action, Adventure",
     image: require("@/assets/images/movie2.png"),
   },
   {
